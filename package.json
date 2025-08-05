@@ -1,0 +1,19 @@
+{
+  "name": "csvtohb",
+  "version": "1.0.0",
+  "description": "nodejs server to upload csv data  to Hubspot",
+  "main": "csvToHsServer.js",
+  "scripts": {
+    "test": "node csvToHsServer.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@hubspot/api-client": "^12.0.1",
+    "axios": "^1.7.9",
+    "csv-parser": "^3.0.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "xlsx": "^0.18.5"
+  }
+}
